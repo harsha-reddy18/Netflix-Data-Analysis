@@ -1,2 +1,18 @@
-# Netflix-Data-Analysis
-Data analysis project on Netflix dataset using Python, Pandas, and visualization tools to explore trends in movies and TV shows.
+# Netflix Data Analysis
+This project analyzes Netflix dataset using Python.
+## Tools Used
+- Python
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+## Project Features
+- Data cleaning
+- Genre analysis
+- Ratings analysis
+- Graphs and visualizations
+## Files Included
+- Dataset file
+- Python notebook
+- Graph screenshots
+## Author
+Harsha Vardhan
